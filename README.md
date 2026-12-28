@@ -107,8 +107,8 @@ btterm은 **"개발자 한 명의 매일 쓰는 SSH 작업을 이 앱 하나로 
 
 | 항목 | 버전 |
 |---|---|
-| Node.js | 24(`client/.nvmrc`, Electron 내장 Node와 같은 메이저) |
-| pnpm | 11.1.3(`corepack enable`이면 자동) |
+| Node.js | 24.24.0(`client/.nvmrc`, Electron 내장 Node와 일치) |
+| pnpm | 11.29.1(`corepack enable`이면 자동) |
 | Git | 아무 최신 버전 |
 | macOS만 | Xcode Command Line Tools(`xcode-select --install`) |
 

@@ -411,12 +411,12 @@ interface HostKeyStore { verify(host: string, port: number, key: HostKey): Promi
 interface Clock { now(): number; setTimeout(fn: () => void, ms: number): Cancel }
 ```
 
-### 5.5 기술 스택과 버전(2026-10-20 기준, 착수 시 재확인)
+### 5.5 기술 스택과 버전(2026-12-28 기준)
 
 | 영역 | 선택 | 비고 |
 |---|---|---|
-| 런타임 | **Electron 44.9.0**(내장 Node 24.22, Chrome 152) | 8주 주기 정기 업그레이드. Node는 `.nvmrc` 24, pnpm 11.1.3 |
-| 빌드 | **electron-vite 6.0 (Vite 8)** + electron-builder 26.15 | NSIS per-user, `npmRebuild: false` |
+| 런타임 | **Electron 44.13.3**(내장 Node 24.24.0, Chrome 152) | 8주 주기 정기 업그레이드. Node는 `.nvmrc` 24.24.0, pnpm 11.29.1 |
+| 빌드 | **electron-vite 6.0 (Vite 8)** + electron-builder 26.18 | NSIS per-user, `npmRebuild: false` |
 | UI | **React 19.3** + **TypeScript ~6.0.3** | TS 7은 typescript-eslint 미지원이라 6.0 고정(K1) |
 | 터미널 | **@xterm/xterm 6.0** + fit 0.11 / webgl 0.19 / unicode11 0.9 (search·web-links·serialize는 1-4) | canvas addon 사용 금지 |
 | SSH | **ssh2 1.17.0 고정**(`^` 없음) | patch-package 대비 |
@@ -424,7 +424,7 @@ interface Clock { now(): number; setTimeout(fn: () => void, ms: number): Cancel 
 | 저장 | JSON + 스키마 버전 | SQLite는 필요 시 |
 | 비밀 | Electron `safeStorage`(async API) | |
 | 검증 | **zod 4.6** | IPC 경계 |
-| 테스트 | **Vitest 5**(core·desktop·integration 프로젝트), **Playwright 1.64 `_electron`**, `@xterm/headless`, Docker compose sshd | testcontainers는 쓰지 않고 compose로 대체. toxiproxy는 1-3에서 추가 |
+| 테스트 | **Vitest 5**(core·desktop·integration 프로젝트), **Playwright 1.66 `_electron`**, `@xterm/headless`, Docker compose sshd | testcontainers는 쓰지 않고 compose로 대체. toxiproxy는 1-3에서 추가 |
 
 ### 5.6 크로스플랫폼 설계
 

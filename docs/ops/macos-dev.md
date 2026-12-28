@@ -8,8 +8,8 @@ Windows에서 하던 작업을 맥에서 받아 macOS 대응(2-D)을 진행하�
 |---|---|
 | macOS | Apple Silicon 또는 Intel |
 | Xcode Command Line Tools | `xcode-select --install` (codesign·git) |
-| Node | `client/.nvmrc`의 메이저(**24**, Electron 내장 Node와 일치). `nvm install` 또는 `fnm use` |
-| pnpm | `package.json`의 `packageManager`(**pnpm 11.1.3**). `corepack enable` 후 자동 |
+| Node | `client/.nvmrc`의 버전(**24.24.0**, Electron 내장 Node와 일치). `nvm install` 또는 `fnm use` |
+| pnpm | `package.json`의 `packageManager`(**pnpm 11.29.1**). `corepack enable` 후 자동 |
 | Docker Desktop | 통합 테스트용 sshd(`client/desktop/test/sshd/compose.yml`, linuxserver/openssh는 arm64 이미지 있음) |
 | GitHub 접근 | 저장소 `al8bright/btterm`(public). HTTPS로 받는다 |
 

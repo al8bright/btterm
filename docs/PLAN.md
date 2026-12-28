@@ -57,7 +57,7 @@
 | 상태 | 작업 | 비고 |
 |---|---|---|
 | 🟡 | 원격 저장소 연결(GitHub, public), main force push 금지 설정 | 연결 완료. GitHub 보호 설정은 미확인 |
-| ✅ | `.nvmrc`(24 = Electron 44 내장 Node 24.22), `packageManager`(pnpm 11.1.3), `engines`, `engine-strict`, `nodeLinker: hoisted` | |
+| ✅ | `.nvmrc`(24.24.0 = Electron 44 내장 Node 24.24.0), `packageManager`(pnpm 11.29.1), `engines`, `engine-strict`, `nodeLinker: hoisted` | |
 | ✅ | pnpm workspace: `client/core`, `client/ui`, `client/desktop/src/{main,preload,session-host,platform,shared,renderer}` | renderer 진입점만 desktop에 남김 |
 | ✅ | electron-vite 6 + React 19 + TS 6.0, electron-builder(NSIS, Fuses) | TS는 typescript-eslint 호환 때문에 6.0 고정 |
 | ✅ | 강제 장치 | ESLint(core 전역·`Date.now`, OS 분기, i18n 리터럴, shell·crashReporter import, skip/only), dependency-cruiser(프로세스·패키지 경계), stylelint(hex 금지), Prettier, tsc — 의도한 위반을 잡는지 2026-10-20 확인 |

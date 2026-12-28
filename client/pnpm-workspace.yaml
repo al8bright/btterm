@@ -13,16 +13,10 @@ allowBuilds:
   electron-winstaller: false
   lefthook: true
 
-minimumReleaseAgeExclude:
-  - '@typescript-eslint/eslint-plugin@8.72.0'
-  - '@typescript-eslint/parser@8.72.0'
-  - '@typescript-eslint/project-service@8.72.0'
-  - '@typescript-eslint/scope-manager@8.72.0'
-  - '@typescript-eslint/tsconfig-utils@8.72.0'
-  - '@typescript-eslint/type-utils@8.72.0'
-  - '@typescript-eslint/types@8.72.0'
-  - '@typescript-eslint/typescript-estree@8.72.0'
-  - '@typescript-eslint/utils@8.72.0'
-  - '@typescript-eslint/visitor-keys@8.72.0'
-  - typescript-eslint@8.72.0
-  - dependency-cruiser@18.7.0
+# electron-builder 26.18의 전이 의존성 보안 패치. 상위 패키지 갱신 시 재검토한다.
+overrides:
+  'app-builder-lib@26.18.0>tar': '8.2.2'
+  'node-gyp@12.4.0>tar': '8.2.2'
+  'app-builder-lib@26.18.0>minimatch': '11.0.28'
+  '@electron/universal@2.0.3>minimatch': '11.0.28'
+  'semver@>=7 <7.8.6': '7.8.6'
